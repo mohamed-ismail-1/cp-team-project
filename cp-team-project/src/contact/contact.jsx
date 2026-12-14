@@ -36,7 +36,7 @@ const Contact = () => {
     <section className="contact-page">
       <div className="contact-header">
         <h1>Contact FreshMart Supermarket</h1>
-        <p>Have a question about an order, product availability, or delivery? We are here to help.</p>
+        
       </div>
 
       <div className="contact-container">
