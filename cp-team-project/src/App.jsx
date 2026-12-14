@@ -2,11 +2,10 @@ import React from 'react';
 import { BrowserRouter, Routes, Route, NavLink } from 'react-router-dom';
 import './App.css';
 import Contact from './contact/contact';
+import About from './about/About';
 
 // Replace these with your actual page imports (e.g., import About from './About';)
 const Home = () => <h1>Home Page</h1>;
-const About = () => <h1>About Page</h1>;
-// const Contact = () => <h1>Contact Page</h1>;
 const NotFound = () => <h1>404 - Page Not Found</h1>;
 
 function App() {
